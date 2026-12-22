@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feedback Form | Student Library Information System</title>
+</head>
+<body>
+<header>
+  <h1>📚 Student Library Information System</h1>
+  <p><em>University Library &ndash; Department of Computer Science</em></p>
+</header>
+<hr>
+<nav>
+    <a href="Index.html">Home</a> |
+    <a href="Service.html">Services</a> |
+    <a href="news.html">News & Events</a> |
+    <a href="Gallery.html">Gallery</a> |
+    <a href="about.html">About Us</a> |
+    <a href="Contact.html">Contact</a> |
+    <a href="Form.html">Feedback Form</a> |
+    <a href="Developers.html">Developers</a>
+</nav>
+<hr>
+<main>
+  <h2>Library Feedback Form</h2>
+
+  <form action="#" method="post">
+
+    <fieldset>
+      <legend><b>Personal Information</b></legend>
+      <p><label>Full Name: <input type="text" name="fullname" placeholder="e.g. John Doe" required size="35"></label></p>
+      <p><label>Student ID: <input type="text" name="studentid" required placeholder="e.g. UGR/1234/15"></label></p>
+      <p>Gender:
+        <input type="radio" name="gender" value="male" id="m"> <label for="m">Male</label>
+        <input type="radio" name="gender" value="female" id="f"> <label for="f">Female</label>
+      </p>
+    </fieldset>
+    <br>
+
+    <fieldset>
+      <legend><b>Academic Information</b></legend>
+      <p><label>Department:
+        <select name="dept">
+          <option value="">-- Select --</option>
+          <option>Computer Science</option>
+          <option>Electrical Engineering</option>
+          <option>Medicine</option>
+          <option>Business</option>
+          <option>Law</option>
+        </select></label></p>
+      <p><label>Year of Study:
+        <select name="year">
+          <option>1st Year</option><option>2nd Year</option>
+          <option>3rd Year</option><option>4th Year</option>
+          <option>5th Year</option>
+        </select></label></p>
+    </fieldset>
+    <br>
+
+            <fieldset>
+            <legend><b>Your Feedback</b></legend>
+
+            <p>How do you rate our library services?</p>
+
+            <input type="radio" id="poor" name="rating" value="Poor" required>
+            <label for="poor">Poor</label>
+
+            <input type="radio" id="average" name="rating" value="Average">
+            <label for="average">Average</label>
+
+            <input type="radio" id="excellent" name="rating" value="Excellent">
+            <label for="excellent">Excellent</label>
+            
+                        <p>
+                <label for="comments">Comments and Suggestions:</label>
+                <br>
+                <textarea id="comments" name="comments"
+                rows="6" cols="50"
+                placeholder="Write your feedback or suggestions here..."
+                required></textarea>
+            </p>
+
+
+    <br>
+
+    <p><input type="checkbox" name="agree" required> I agree to follow the library rules and regulations.</p>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Clear">
+  </form>
+</main>
+<hr>
+<footer>
+  <p>&copy; 2026 University Library. All rights reserved.<br>
+  Developed by Computer Science 3rd Year Students.</p>
+</footer>
+</body>
+</html>
